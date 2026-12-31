@@ -1,0 +1,19 @@
+name: gujarati_quiz_game
+description: જ્ઞાન કસોટી - રંગીન અને મજેદાર ગુજરાતી જનરલ નોલેજ ક્વિઝ ગેમ (Flutter Android & iOS).
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
