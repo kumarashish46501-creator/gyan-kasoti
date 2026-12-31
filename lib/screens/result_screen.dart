@@ -187,12 +187,12 @@ class _ResultScreenState extends State<ResultScreen> {
                 ),
               ],
             ),
-            child: const Row(
+            child: Row(
               mainAxisSize: MainAxisSize.min,
               children: [
-                Icon(Icons.auto_awesome_rounded,
+                const Icon(Icons.auto_awesome_rounded,
                     color: AppTheme.deepIndigo, size: 18),
-                SizedBox(width: 6),
+                const SizedBox(width: 6),
                 Text(
                   _s.newHigh,
                   style: const TextStyle(
